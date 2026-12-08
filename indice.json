@@ -1,5 +1,6 @@
 {
   "canciones": [
-    { "id": "toxic", "titulo": "Toxic", "artista": "Britney Spears" }
+    { "id": "toxic", "titulo": "Toxic", "artista": "Britney Spears" },
+    { "id": "hypnotize-2007-remaster", "titulo": "Hypnotize (2007 Remaster)", "artista": "The Notorious B.I.G." }
   ]
 }
